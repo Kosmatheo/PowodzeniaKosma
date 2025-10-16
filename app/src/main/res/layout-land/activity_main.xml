@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@color/Pomarańcz">
+
+    <ImageView
+        android:id="@+id/Obraz"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        app:srcCompat="@drawable/eren" />
+
+    <TextView
+        android:id="@+id/pytanie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Czy ten człowiek zabił 80% ludności?"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="30dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/tak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Tak"
+            android:backgroundTint="#1B7801"/>
+
+        <Button
+            android:id="@+id/nie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Nie"
+            android:layout_marginLeft="40dp"
+            android:backgroundTint="#DE0000"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/podpowiedz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Podpowiedź"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:backgroundTint="#028EAB"/>
+
+    <Button
+        android:id="@+id/nast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Następne"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:backgroundTint="#FFB900"/>
+
+    <Button
+        android:id="@+id/reset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        android:text="Rozpocznij test od nowa"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"/>
+
+</LinearLayout>
